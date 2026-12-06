@@ -1,3 +1,13 @@
+# MT-32 Pi for MiSTer FPGA
+
+<p align="center">
+  <img src="images/mt32-pi-mister-rosa-roxo.webp" width="360" alt="MT32 Pi MIDI audio expansion for MiSTer FPGA in pink and violet">
+</p>
+
+MiSTer FPGA–focused fork of [Dale Whinham's mt32-pi](https://github.com/dwhinham/mt32-pi). The original project notes and documentation follow.
+
+---
+
 ## Please note
 
 **It's unlikely that there will be any further releases of mt32-pi.**
@@ -13,10 +23,6 @@ To those who supported this project in the past, especially whilst I was a strug
 ---
 
 [![mt32-pi CI](https://github.com/dwhinham/mt32-pi/workflows/mt32-pi%20CI/badge.svg)](https://github.com/dwhinham/mt32-pi/actions?query=workflow:"mt32-pi+CI")
-
-<h1 align="center">
-    <img width="90%" title="mt32-pi - Baremetal synthesizer system" src="images/mt32pi_logo.svg">
-</h1>
 
 - A work-in-progress baremetal MIDI synthesizer for the Raspberry Pi 3 or above, based on [Munt], [FluidSynth] and [Circle].
 - Turn your Raspberry Pi into a dedicated emulation of the [famous multi-timbre sound module][Roland MT-32] used by countless classic MS-DOS, PC-98 and Sharp X68000 games!
