@@ -1,7 +1,7 @@
 # MT-32 Pi for MiSTer FPGA
 
 <p align="center">
-  <img src="images/mt32-pi-mister-rosa-roxo.webp" width="360" alt="MT32 Pi MIDI audio expansion for MiSTer FPGA in pink and violet">
+  <img src="images/mt32-pi-mister-category.webp" width="360" alt="MT32 Pi MIDI audio expansion for MiSTer FPGA with a black raised wordmark">
 </p>
 
 MiSTer FPGA–focused fork of [Dale Whinham's mt32-pi](https://github.com/dwhinham/mt32-pi). The original project notes and documentation follow.
